@@ -1,0 +1,230 @@
+{
+  "provinces": [
+  { "name": "Aceh", "regencies": [
+    { "name": "Banda Aceh", "districts": [
+      { "name": "Kuta Alam", "villages": ["Gampong Keudah", "Gampong Lam Ara"] },
+      { "name": "Kuta Raja", "villages": ["Lhong Raya", "Baiturrahman"] }
+    ]},
+    { "name": "Aceh Besar", "districts": [
+      { "name": "Kuta Baro", "villages": ["Cot Girek", "Keumala"] }
+    ]}
+  ]},
+  { "name": "Bali", "regencies": [
+    { "name": "Denpasar", "districts": [
+      { "name": "Denpasar Selatan", "villages": ["Sanur", "Sidakarya"] },
+      { "name": "Denpasar Barat", "villages": ["Pemecutan", "Pemecutan Klod"] }
+    ]},
+    { "name": "Badung", "districts": [
+      { "name": "Kuta", "villages": ["Kuta", "Legian"] }
+    ]}
+  ]},
+  { "name": "Bangka Belitung", "regencies": [
+    { "name": "Pangkal Pinang", "districts": [
+      { "name": "Pangkal Balam", "villages": ["Gelanggang", "Lobam"] }
+    ]}
+  ]},
+  { "name": "Banten", "regencies": [
+    { "name": "Serang", "districts": [
+      { "name": "Serang", "villages": ["Pamarayan", "Puloampel"] }
+    ]},
+    { "name": "Tangerang", "districts": [
+      { "name": "Cileduk", "villages": ["Ciledug", "Karang Tengah"] }
+    ]}
+  ]},
+  { "name": "Bengkulu", "regencies": [
+    { "name": "Bengkulu", "districts": [
+      { "name": "Teluk Segara", "villages": ["Ratu Agung", "Pasar Minggu"] }
+    ]}
+  ]},
+  { "name": "DI Yogyakarta", "regencies": [
+    { "name": "Yogyakarta", "districts": [
+      { "name": "Gondokusuman", "villages": ["Cokrodiningratan", "Suryatmajan"] },
+      { "name": "Umbulharjo", "villages": ["Purbayan", "Sendangmulyo"] }
+    ]}
+  ]},
+  { "name": "DKI Jakarta", "regencies": [
+    { "name": "Jakarta Pusat", "districts": [
+      { "name": "Gambir", "villages": ["Pintu Air", "Cikini"] }
+    ]},
+    { "name": "Jakarta Selatan", "districts": [
+      { "name": "Kebayoran Baru", "villages": ["Gandaria", "Pulo"] }
+    ]}
+  ]},
+  { "name": "Gorontalo", "regencies": [
+    { "name": "Gorontalo", "districts": [
+      { "name": "Kota Selatan", "villages": ["Dumbo Raya", "Tamalate"] }
+    ]}
+  ]},
+  { "name": "Jambi", "regencies": [
+    { "name": "Kota Jambi", "districts": [
+      { "name": "Telanaipura", "villages": ["Damang Baru", "Kampung Baru"] }
+    ]}
+  ]},
+  { "name": "Jawa Barat", "regencies": [
+    { "name": "Bandung", "districts": [
+      { "name": "Buah Batu", "villages": [
+        "Buah Batu",
+        "Cibiru Wetan",
+        "Sukamenak",
+        "Mekarwangi",
+        "Rancabolang",
+        "Cibadak",
+        "Cibaduyut Kidul",
+        "Cibaduyut Lor",
+        "Babakan Ciparay",
+        "Cigending",
+        "Cipagalo",
+        "Cigondewah Kulon",
+        "Cigondewah Wetan",
+        "Cipedes",
+        "Sukaraja",
+        "Pasirkoja",
+        "Maleer",
+        "Kebon Jeruk",
+        "Sukapada",
+        "Sukarasa",
+        "Neglasari",
+        "Cicaheum",
+        "Citemu",
+        "Cisalak",
+        "Cikudapateuh"
+      ] },
+      { "name": "Kiaracondong", "villages": ["Cigereleng", "Kebon Kelapa"] }
+    ]},
+    { "name": "Sumedang", "districts": [
+      { "name": "Sumedang Selatan", "villages": ["Cimalaka", "Cilembu"] }
+    ]},
+    { "name": "Bogor", "districts": [
+      { "name": "Cibinong", "villages": ["Cibinong", "Cibuntu"] }
+    ]}
+  ]},
+  { "name": "Jawa Tengah", "regencies": [
+    { "name": "Semarang", "districts": [
+      { "name": "Semarang Selatan", "villages": ["Tlogosari", "Banyumanik"] },
+      { "name": "Semarang Timur", "villages": ["Jagalan", "Pedalangan"] }
+    ]},
+    { "name": "Pekalongan", "districts": [
+      { "name": "Pekalongan Barat", "villages": ["Kedungwuni", "Kedungjati"] }
+    ]}
+  ]},
+  { "name": "Jawa Timur", "regencies": [
+    { "name": "Surabaya", "districts": [
+      { "name": "Sawahan", "villages": ["Kupang Krajan", "Sawahan"] },
+      { "name": "Wonokromo", "villages": ["Ngagel", "Jagir"] }
+    ]},
+    { "name": "Malang", "districts": [
+      { "name": "Klojen", "villages": ["Kauman", "Blimbing"] }
+    ]}
+  ]},
+  { "name": "Kalimantan Barat", "regencies": [
+    { "name": "Pontianak", "districts": [
+      { "name": "Pontianak Utara", "villages": ["Bansir Laut", "Rawa Laut"] }
+    ]}
+  ]},
+  { "name": "Kalimantan Selatan", "regencies": [
+    { "name": "Banjarmasin", "districts": [
+      { "name": "Banjarmasin Barat", "villages": ["Benua Anyar", "Pasar Lama"] }
+    ]}
+  ]},
+  { "name": "Kalimantan Tengah", "regencies": [
+    { "name": "Palangka Raya", "districts": [
+      { "name": "Jekan Raya", "villages": ["Kereng Bangkirai", "Pahandut"] }
+    ]}
+  ]},
+  { "name": "Kalimantan Timur", "regencies": [
+    { "name": "Samarinda", "districts": [
+      { "name": "Samarinda Ilir", "villages": ["Palaran", "Sungai Kunjang"] }
+    ]}
+  ]},
+  { "name": "Kalimantan Utara", "regencies": [
+    { "name": "Tanjung Selor", "districts": [
+      { "name": "Tanjung Selor", "villages": ["Gunung Seriang", "Sesayap"] }
+    ]}
+  ]},
+  { "name": "Kepulauan Riau", "regencies": [
+    { "name": "Batam", "districts": [
+      { "name": "Batam Kota", "villages": ["Batu Aji", "Balaikota"] }
+    ]}
+  ]},
+  { "name": "Lampung", "regencies": [
+    { "name": "Bandar Lampung", "districts": [
+      { "name": "Tanjung Karang", "villages": ["Way Halim", "Radin Inten II"] }
+    ]}
+  ]},
+  { "name": "Maluku", "regencies": [
+    { "name": "Ambon", "districts": [
+      { "name": "Sirimau", "villages": ["Rutong", "Hative Kecil"] }
+    ]}
+  ]},
+  { "name": "Maluku Utara", "regencies": [
+    { "name": "Ternate", "districts": [
+      { "name": "Ternate Selatan", "villages": ["Dufa Dufa", "Batu Angus"] }
+    ]}
+  ]},
+  { "name": "Nusa Tenggara Barat", "regencies": [
+    { "name": "Mataram", "districts": [
+      { "name": "Ampenan", "villages": ["Ampenan Barat", "Ampenan Tengah"] }
+    ]}
+  ]},
+  { "name": "Nusa Tenggara Timur", "regencies": [
+    { "name": "Kupang", "districts": [
+      { "name": "Alak", "villages": ["Manulai II", "Oebobo"] }
+    ]}
+  ]},
+  { "name": "Papua", "regencies": [
+    { "name": "Jayapura", "districts": [
+      { "name": "Abepura", "villages": ["Harris", "Abepura Raya"] }
+    ]}
+  ]},
+  { "name": "Papua Barat", "regencies": [
+    { "name": "Manokwari", "districts": [
+      { "name": "Manokwari Barat", "villages": ["Sowi", "Wosi"] }
+    ]}
+  ]},
+  { "name": "Riau", "regencies": [
+    { "name": "Pekanbaru", "districts": [
+      { "name": "Senapelan", "villages": ["Tangkerang Selatan", "Tangkerang Timur"] }
+    ]}
+  ]},
+  { "name": "Sulawesi Barat", "regencies": [
+    { "name": "Mamuju", "districts": [
+      { "name": "Mamuju", "villages": ["Binanga", "Rata"] }
+    ]}
+  ]},
+  { "name": "Sulawesi Selatan", "regencies": [
+    { "name": "Makassar", "districts": [
+      { "name": "Ujung Pandang", "villages": ["Ujung Pandang", "Pantai Losari"] }
+    ]}
+  ]},
+  { "name": "Sulawesi Tengah", "regencies": [
+    { "name": "Palu", "districts": [
+      { "name": "Palu Selatan", "villages": ["Tendera", "Talise"] }
+    ]}
+  ]},
+  { "name": "Sulawesi Tenggara", "regencies": [
+    { "name": "Kendari", "districts": [
+      { "name": "Kendari Barat", "villages": ["Kamboja", "Baruga"] }
+    ]}
+  ]},
+  { "name": "Sulawesi Utara", "regencies": [
+    { "name": "Manado", "districts": [
+      { "name": "Bunaken", "villages": ["Mapanget", "Tikala"] }
+    ]}
+  ]},
+  { "name": "Sumatera Barat", "regencies": [
+    { "name": "Padang", "districts": [
+      { "name": "Padang Barat", "villages": ["Padang Pasir", "Pasa Gadang"] }
+    ]}
+  ]},
+  { "name": "Sumatera Selatan", "regencies": [
+    { "name": "Palembang", "districts": [
+      { "name": "Ilir Barat I", "villages": ["1 Ulu", "2 Ulu"] }
+    ]}
+  ]},
+  { "name": "Sumatera Utara", "regencies": [
+    { "name": "Medan", "districts": [
+      { "name": "Medan Kota", "villages": ["Pasar Merah", "Kesawan"] }
+    ]}
+  ]}
+  ]
+}
